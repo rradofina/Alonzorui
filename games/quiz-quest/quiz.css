@@ -1,0 +1,30 @@
+@font-face { font-family: "Quest Letters"; font-weight: 400; src: url(andika_regular.ttf); }
+@font-face { font-family: "Quest Letters"; font-weight: 700; src: url(andika_bold.ttf); }
+@font-face { font-family: "Quest Hanzi"; src: url(hanzi_simplified.ttf); }
+canvas#view { touch-action: none; }
+canvas#view[hidden] { display: none; }
+.cover { justify-content: safe center; touch-action: pan-y; }
+.row { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; max-width: 720px; }
+.row button {
+  min-height: 52px; padding: 8px 20px; border-radius: 999px; font-weight: 800; font-size: 20px;
+  background: rgba(255,255,255,.88); color: #0c4a6e;
+}
+#grades button[aria-pressed=true] { background: #0c4a6e; color: #fff; }
+#subjects button { font-size: 17px; min-height: 46px; padding: 6px 16px; }
+#subjects button::before { content: "○ "; }
+#subjects button[aria-pressed=true]::before { content: "✓ "; }
+#subjects button[aria-pressed=false] { background: rgba(255,255,255,.45); }
+.play:disabled { filter: grayscale(.6); }
+.book, .again { background: rgba(255,255,255,.88); color: #0c4a6e; font-weight: 800; font-size: 18px; min-height: 46px; padding: 8px 22px; border-radius: 999px; }
+.again { font-size: 16px; }
+.about { max-width: 460px; color: #0c4a6e; font-size: 16px; }
+.about summary { cursor: pointer; font-weight: 800; padding: 10px; }
+.about p { font-size: 16px; margin-bottom: 8px; }
+.about a { color: inherit; }
+.emoji.big { font-size: min(40vw, 190px); }
+#ways { list-style: none; color: #0c4a6e; font-weight: 800; font-size: 19px; line-height: 1.5; }
+#all { display: grid; grid-template-columns: repeat(auto-fill, minmax(76px, 1fr)); gap: 10px; width: min(720px, 100%); font-size: 50px; line-height: 1.3; }
+#all i { font-style: normal; background: rgba(255,255,255,.6); border-radius: 20px; }
+#all i.no { filter: brightness(0); opacity: .16; }
+
+:root { --top: env(safe-area-inset-top, 0px); --bottom: env(safe-area-inset-bottom, 0px); }
