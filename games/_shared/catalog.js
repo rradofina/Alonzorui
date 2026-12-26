@@ -1,4 +1,5 @@
 export const CATALOG = [
+  { slug: "quiz-quest", emoji: "🦉", name: "Quiz Quest", tag: "Math, Mandarin, English, Filipino", vibe: "learn", who: "Alon", art: "linear-gradient(160deg, #34d399, #fde68a)" },
   { slug: "sky-buddies", emoji: "✈️", name: "Sky Buddies", tag: "Endless 3-lane flyer", vibe: "3d", art: "linear-gradient(160deg, #0ea5e9, #f9a8d4 70%, #fde68a)" },
   { slug: "flag-dash", emoji: "🏁", name: "Flag Dash", tag: "Stair race to the flag", vibe: "jump", art: "linear-gradient(160deg, #86efac, #fde68a)" },
   { slug: "bounce-caps", emoji: "🍄", name: "Bounce Caps", tag: "Mushroom coin hunt", vibe: "jump", art: "linear-gradient(160deg, #fb7185, #fbbf24)" },
@@ -44,6 +45,7 @@ export const CATALOG = [
 
 export const VIBES = [
   { id: "all", label: "All" },
+  { id: "learn", label: "Learn" },
   { id: "jump", label: "Jump" },
   { id: "blast", label: "Blast" },
   { id: "race", label: "Race" },

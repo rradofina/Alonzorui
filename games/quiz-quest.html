@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <title>Quiz Quest · AlonzoRui</title>
+  <link rel="stylesheet" href="_shared/shell.css" />
+  <link rel="stylesheet" href="quiz-quest/quiz.css" />
+</head>
+<body>
+  <a class="home" id="home" href="../index.html">Home</a>
+  <canvas id="view" hidden></canvas>
+
+  <section class="cover" id="cover">
+    <div class="emoji">🦉</div>
+    <h1>Quiz Quest</h1>
+    <p>Get 5 right and win a sticker!</p>
+    <div class="row" id="grades"></div>
+    <div class="row" id="subjects"></div>
+    <button class="play" id="play" disabled>Loading…</button>
+    <button class="book" id="open">Stickers <b id="have"></b></button>
+    <details class="about">
+      <summary>For parents</summary>
+      <p>The grade is only the start. When the answers come right and quickly it jumps ahead, and when it gets too hard it goes back. Each grade keeps its own progress on this device.</p>
+      <p><button class="again" id="reset">Start this grade over</button></p>
+      <p>Uses Andika, LXGW WenKai, Make Me a Hanzi and Audio-CMN. <a href="quiz-quest/licenses.txt">Licenses</a></p>
+    </details>
+  </section>
+
+  <section class="cover off" id="win">
+    <div class="confetti" id="confetti"></div>
+    <h1 id="cheer">New sticker!</h1>
+    <div class="emoji big" id="sticker"></div>
+    <ul id="ways"></ul>
+    <button class="play" id="more">Next round</button>
+    <button class="book" id="done">Stop</button>
+  </section>
+
+  <section class="cover off" id="stickers">
+    <h1>My stickers</h1>
+    <div id="all"></div>
+    <button class="play" id="shut">Back</button>
+  </section>
+
+  <script src="quiz-quest/quest.js"></script>
+  <script type="module" src="quiz-quest/quiz.js"></script>
+</body>
+</html>

@@ -42,7 +42,7 @@
     .card.hide { display: none; }
     .art { height: 120px; display: flex; align-items: center; justify-content: center; font-size: 64px; position: relative; }
     .art::after {
-      content: "Alon + Dad";
+      content: attr(data-who);
       position: absolute; bottom: 8px; right: 10px;
       font: 800 11px "Trebuchet MS", sans-serif; letter-spacing: .04em;
       background: rgba(12,74,110,.45); color: #fff; padding: 3px 8px; border-radius: 999px;
@@ -94,7 +94,7 @@
       a.dataset.vibe = g.vibe;
       a.dataset.name = (g.name + " " + g.tag).toLowerCase();
       a.innerHTML = `
-        <div class="art" style="background:${g.art}">${g.emoji}</div>
+        <div class="art" data-who="${g.who || "Alon + Dad"}" style="background:${g.art}">${g.emoji}</div>
         <div class="meta">
           <div class="name">${g.name}</div>
           <div class="tag">${g.tag}</div>
